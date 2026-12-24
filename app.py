@@ -178,33 +178,5 @@ if st.button("🔎 Detect Language", type="primary", use_container_width=True):
             st.error("Prediction could not be completed for this input.")
             st.caption(f"Technical details: {error}")
 
-
-# ------------------------------------------------------------
-# 6. Beginner-friendly explanation for an interview demo
-# ------------------------------------------------------------
-with st.expander("How does this project work? (Beginner explanation)"):
-    st.write("**1. Text input:** The user enters a sentence or paragraph.")
-    st.write(
-        "**2. CountVectorizer:** It converts the text into numerical features "
-        "using the vocabulary learned from the training data."
-    )
-    st.write(
-        "**3. Multinomial Naive Bayes:** The trained classifier uses those "
-        "features to predict one of the language labels."
-    )
-    st.write(
-        "**4. Output:** The webpage displays the predicted language."
-    )
-
-    st.code(
-        "text_vector = vectorizer.transform([user_text])\n"
-        "predicted_language = model.predict(text_vector)[0]",
-        language="python",
-    )
-    st.caption(
-        "The vectorizer and classifier are loaded separately. This app does not "
-        "use sklearn Pipeline and does not train the model again."
-    )
-
 st.divider()
 st.caption("NLP Student Project • Built with Python, Scikit-learn and Streamlit")
