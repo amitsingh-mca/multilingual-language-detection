@@ -64,8 +64,6 @@ Arabic has an F1-score of 1.00. The weakest classes are Japanese (0.74), Chinese
 
 ## How to run
 ```bash
-git clone https://github.com/amitsingh-mca/<repo-name>.git
-cd <repo-name>
 pip install -r requirements.txt
 pip install scikit-learn==1.10.0   # version used to save the model
 streamlit run app.py
