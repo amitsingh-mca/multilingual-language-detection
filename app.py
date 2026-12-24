@@ -87,10 +87,7 @@ with st.sidebar:
     st.divider()
     st.subheader("Model evaluation")
     st.metric("Test accuracy", "95.69%")
-    st.caption(
-        "Result recorded in the project notebook using a 67:33 train-test split. "
-        "Actual results depend on the same saved model and test data."
-    )
+    
 
     st.divider()
     st.subheader("How to use")
